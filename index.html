@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Compostela Bus: conduce el C2 y el C4 por Santiago</title>
+<meta name="description" content="Simulador no oficial de las líneas C2 y C4 de Santiago de Compostela, en el navegador.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='4' y='3' width='24' height='24' rx='4' fill='%2312547d'/><path d='M4 13h24v3H4z' fill='%23c92f3c'/><path d='M7 6h18v7H7z' fill='%23eef1f1'/><circle cx='10' cy='27' r='3'/><circle cx='22' cy='27' r='3'/></svg>">
+<link rel="stylesheet" href="estilo.css">
+<style>
+header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding: 28px 0 24px }
+h1 { font-size: clamp(36px, 5vw, 64px); text-wrap: balance } header p { margin: 12px 0 0; max-width: 62ch }
+.calle { position: relative; border-top: 12px solid var(--rojo); height: clamp(300px, 58vh, 660px); overflow: hidden; background: #8fa3ad; --x: 53% }
+.calle img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover } .calle img + img { clip-path: inset(0 0 0 var(--x)) }
+.calle i { position: absolute; top: 0; bottom: 0; left: var(--x); width: 4px; margin-left: -2px; background: var(--claro) }
+.calle i::after { content: ''; position: absolute; top: 84%; left: 50%; width: 46px; height: 46px; margin: -23px; border-radius: 50%; background: var(--claro) url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314242e' stroke-width='2'><path d='M9 7l-5 5 5 5M15 7l5 5-5 5'/></svg>") center/26px no-repeat }
+.calle input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y } .calle:focus-within { outline: 3px solid #f2b705; outline-offset: -3px }
+.faldon { background: var(--azul); color: var(--claro); padding: 26px 0 40px }
+.versiones { display: grid; grid-template-columns: 1fr 1fr; gap: 20px } .versiones > :last-child { text-align: right }
+.boton { display: inline-block; font-size: 25px; padding: 14px 24px 15px; border-radius: 6px; background: var(--claro); color: var(--tinta); text-decoration: none } .boton:hover { background: #ffe08a }
+.versiones p { margin: 10px 0 0; font-size: 15px }
+.datos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 48px; margin-top: 40px } .datos h2 { font-size: 23px } .datos p { margin: 8px 0 0; font-size: 16px }
+footer { margin-top: 36px; font-size: 15px }
+@media (max-width: 760px) { .datos { grid-template-columns: 1fr } .boton { font-size: 20px; padding: 12px 14px } .versiones { gap: 12px } header { gap: 12px } }
+</style>
+</head>
+<body>
+<header class="ancho">
+  <div>
+    <h1><span class="es">Conduce el C2 y el C4 por Santiago</span><span class="gl">Conduce o C2 e o C4 por Santiago</span></h1>
+    <p><span class="es">Son 1,7 km de calle real entre San Clemente y Vista Alegre, dibujados de dos maneras. Arrastra la imagen para compararlas y entra en la que prefieras.</span><span class="gl">Son 1,7 km de rúa real entre San Clemente e Vista Alegre, debuxados de dúas maneiras. Arrastra a imaxe para comparalas e entra na que prefiras.</span></p>
+  </div>
+  <button class="idioma" id="idioma"><span class="es" lang="gl">Galego</span><span class="gl" lang="es">Español</span></button>
+</header>
+<div class="calle" id="calle">
+  <img src="cartoon.webp" alt=""><img src="realista.webp" alt=""><i></i>
+  <input type="range" min="0" max="100" step="0.5" value="53" aria-label="Comparar cartoon / hiperrealista">
+</div>
+<main class="faldon"><div class="ancho">
+  <div class="versiones">
+    <div><a class="boton" data-juego href="cartoon/"><span class="es">Entrar en la versión cartoon</span><span class="gl">Entrar na versión cartoon</span></a><p><span class="es">Descarga 7 MB</span><span class="gl">Descarga 7 MB</span></p></div>
+    <div><a class="boton" data-juego href="realista/"><span class="es">Entrar en la hiperrealista</span><span class="gl">Entrar na hiperrealista</span></a><p><span class="es">Descarga 18 MB</span><span class="gl">Descarga 18 MB</span></p></div>
+  </div>
+  <div class="datos">
+    <section><h2><span class="es">Qué puedes hacer</span><span class="gl">Que podes facer</span></h2><p><span class="es">Llevar el bus con el teclado, abrir puertas en cada parada, cobrar en efectivo y dar el cambio. O sentarte y mirar por la ventanilla.</span><span class="gl">Levar o bus co teclado, abrir portas en cada parada, cobrar en efectivo e dar o cambio. Ou sentar e mirar pola xanela.</span></p></section>
+    <section><h2><span class="es">Qué necesitas</span><span class="gl">Que necesitas</span></h2><p><span class="es">Un ordenador con teclado y un navegador reciente. No está probado en móviles ni tabletas.</span><span class="gl">Un ordenador con teclado e un navegador recente. Non está probado en móbiles nin tabletas.</span></p></section>
+    <section><h2><span class="es">Qué es real</span><span class="gl">Que é real</span></h2><p><span class="es">Las calles, las paradas, los horarios y la forma de los edificios salen de datos públicos. Los comercios, los tiempos de los semáforos y el interior del bus son inventados o aproximados.</span><span class="gl">As rúas, as paradas, os horarios e a forma dos edificios saen de datos públicos. Os comercios, os tempos dos semáforos e o interior do bus son inventados ou aproximados.</span></p></section>
+  </div>
+  <footer><span class="es">Proyecto no oficial, sin relación con la empresa del bus urbano ni con el Concello de Santiago. <a href="creditos/">Créditos y licencias</a></span><span class="gl">Proxecto non oficial, sen relación coa empresa do bus urbano nin co Concello de Santiago. <a href="creditos/">Créditos e licenzas</a></span></footer>
+</div></main>
+<script src="idioma.js"></script>
+<script>
+const calle = document.getElementById('calle'), barra = calle.querySelector('input'), mueve = () => calle.style.setProperty('--x', barra.value + '%')
+barra.addEventListener('input', mueve); mueve()
+</script>
+</body>
+</html>

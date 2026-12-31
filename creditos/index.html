@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Compostela Bus: créditos y licencias</title>
+<link rel="stylesheet" href="../estilo.css">
+<style>
+header { border-bottom: 12px solid var(--rojo); padding: 22px 0 26px } header .ancho { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px }
+h1 { font-size: clamp(34px, 4.4vw, 56px); margin-top: 14px } main { padding: 30px 0 60px } main p, main ul { max-width: 72ch } h2 { font-size: 28px; margin: 40px 0 10px } h2:first-child { margin-top: 0 }
+li { margin: 8px 0 } .tabla { overflow-x: auto } table { border-collapse: collapse; width: 100%; font-size: 16px } th, td { text-align: left; vertical-align: top; padding: 10px 18px 10px 0; border-bottom: 1px solid #14242e33 } th { font-weight: 600 } code { font-size: 14px }
+</style>
+</head>
+<body>
+<header><div class="ancho"><div><a href="../"><span class="es">Volver al inicio</span><span class="gl">Volver ao inicio</span></a><h1><span class="es">Créditos y licencias</span><span class="gl">Créditos e licenzas</span></h1></div><button class="idioma" id="idioma"><span class="es" lang="gl">Galego</span><span class="gl" lang="es">Español</span></button></div></header>
+<main class="ancho">
+<section class="es">
+<h2>Proyecto no oficial</h2>
+<p>Este simulador no tiene relación con la empresa del bus urbano, el Concello de Santiago ni ninguna de las instituciones citadas, y ninguna de ellas lo respalda. Los horarios pueden estar anticuados: no lo uses para planear un viaje.</p>
+<h2>De dónde salen los datos</h2>
+<div class="tabla"><table>
+<tr><th>Qué</th><th>Fuente</th><th>Licencia</th></tr>
+<tr><td>Calles, usos del suelo, parte de la señalización y contorno de la Catedral</td><td>© <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a></td><td><a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a></td></tr>
+<tr><td>Horarios, nombres y posición de las paradas</td><td>STELA y Concello de Santiago, a través de <a href="https://github.com/buses-compostela/buses-compostela.github.io">buses-compostela</a>; copia del 27-12-2026, modificada</td><td><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a></td></tr>
+<tr><td>Contorno y plantas de los edificios</td><td><a href="https://www.catastro.hacienda.gob.es/webinspire/index.html">Dirección General del Catastro</a>, servicios INSPIRE, diciembre de 2026</td><td>Obra transformada; ver abajo</td></tr>
+<tr><td>Terreno</td><td>Obra derivada de MDT05 y MDT25, <a href="https://www.scne.es">IGN / SCNE</a></td><td><a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a></td></tr>
+<tr><td>Marcas viales, anchos, alturas y árboles</td><td>Medidos sobre la ortofoto PNOA y el LiDAR, <a href="https://www.scne.es">IGN / SCNE</a></td><td>CC BY 4.0</td></tr>
+<tr><td>Texturas y cielo de la versión hiperrealista</td><td><a href="https://polyhaven.com">Poly Haven</a>: Rob Tuytel, Amal Kumar, Dimitrios Savva, Charlotte Baglioni, Greg Zaal y Jarod Guest; retocadas</td><td>CC0 1.0</td></tr>
+<tr><td>Código base</td><td><a href="https://github.com/orbitaloop/barcelona-3d">Barcelona 3D</a>, de Simple AI Studio</td><td><a href="../LICENSE.txt">MIT</a></td></tr>
+<tr><td>Bibliotecas del juego</td><td>three.js, postprocessing, n8ao y otras</td><td><a href="../THIRD-PARTY-LICENSES.txt">Textos completos</a></td></tr>
+<tr><td>Letra de los títulos</td><td>Barlow Condensed</td><td><a href="../fuentes/barlow-OFL.txt">SIL OFL 1.1</a></td></tr>
+</table></div>
+<p>Para reconocer las fachadas y las señales se miraron fotos de Panoramax (gaptpro, Toni Serra, IagoGV, Awo) y de Wikimedia Commons. Ninguna está en el juego.</p>
+<h2>Edificios y Catastro</h2>
+<p>Los edificios son una obra nueva hecha a partir de datos del Catastro: volúmenes en 3D con alturas medidas y fachadas dibujadas o inventadas. No son información catastral ni tienen valor oficial sobre ningún inmueble, y pueden estar equivocados.</p>
+<h2>Descargar los datos</h2>
+<p>Los archivos que derivan de bases abiertas se pueden descargar y reutilizar con su misma licencia:</p>
+<ul>
+<li>ODbL 1.0: <a href="../data/bus/paths.json" download>recorridos</a>, <a href="../data/pilot/route.json" download>tramo jugable</a> (los nombres y posiciones de sus paradas, CC BY-SA 4.0), <a href="../data/pilot/ground.binz" download>calzadas y aceras</a> con su <a href="../data/pilot/ground.json" download>índice</a>, <a href="../data/pilot/traffic.json" download>tráfico y pasos</a>, <a href="../data/pilot/walks.json" download>aceras de peatones</a>, <a href="../data/pilot/drive.json" download>límites del carril</a> y <a href="../data/pilot/street.json" download>señales y mobiliario</a>.</li>
+<li>CC BY-SA 4.0: <a href="../data/bus/timetable.json" download>horarios</a>.</li>
+</ul>
+<h2>Qué es inventado</h2>
+<p>Los comercios y sus rótulos, los tiempos de los semáforos, el tráfico, los pasajeros y el interior del bus, que toma como guía un catálogo. El modelo de bus está deducido de fotos.</p>
+<h2>Privacidad</h2>
+<p>La web no usa cookies ni analítica. Guarda en tu navegador el idioma y dos ajustes del juego. GitHub, que la aloja, registra la dirección IP de las visitas.</p>
+</section>
+<section class="gl">
+<h2>Proxecto non oficial</h2>
+<p>Este simulador non ten relación coa empresa do bus urbano, o Concello de Santiago nin ningunha das institucións citadas, e ningunha delas o respalda. Os horarios poden estar anticuados: non o uses para planear unha viaxe.</p>
+<h2>De onde saen os datos</h2>
+<div class="tabla"><table>
+<tr><th>Que</th><th>Fonte</th><th>Licenza</th></tr>
+<tr><td>Rúas, usos do solo, parte da sinalización e contorno da Catedral</td><td>© <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a></td><td><a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a></td></tr>
+<tr><td>Horarios, nomes e posición das paradas</td><td>STELA e Concello de Santiago, a través de <a href="https://github.com/buses-compostela/buses-compostela.github.io">buses-compostela</a>; copia do 27-12-2026, modificada</td><td><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.gl">CC BY-SA 4.0</a></td></tr>
+<tr><td>Contorno e plantas dos edificios</td><td><a href="https://www.catastro.hacienda.gob.es/webinspire/index.html">Dirección General del Catastro</a>, servizos INSPIRE, decembro de 2026</td><td>Obra transformada; ver abaixo</td></tr>
+<tr><td>Terreo</td><td>Obra derivada de MDT05 e MDT25, <a href="https://www.scne.es">IGN / SCNE</a></td><td><a href="https://creativecommons.org/licenses/by/4.0/deed.gl">CC BY 4.0</a></td></tr>
+<tr><td>Marcas viarias, anchos, alturas e árbores</td><td>Medidos sobre a ortofoto PNOA e o LiDAR, <a href="https://www.scne.es">IGN / SCNE</a></td><td>CC BY 4.0</td></tr>
+<tr><td>Texturas e ceo da versión hiperrealista</td><td><a href="https://polyhaven.com">Poly Haven</a>: Rob Tuytel, Amal Kumar, Dimitrios Savva, Charlotte Baglioni, Greg Zaal e Jarod Guest; retocadas</td><td>CC0 1.0</td></tr>
+<tr><td>Código base</td><td><a href="https://github.com/orbitaloop/barcelona-3d">Barcelona 3D</a>, de Simple AI Studio</td><td><a href="../LICENSE.txt">MIT</a></td></tr>
+<tr><td>Bibliotecas do xogo</td><td>three.js, postprocessing, n8ao e outras</td><td><a href="../THIRD-PARTY-LICENSES.txt">Textos completos</a></td></tr>
+<tr><td>Letra dos títulos</td><td>Barlow Condensed</td><td><a href="../fuentes/barlow-OFL.txt">SIL OFL 1.1</a></td></tr>
+</table></div>
+<p>Para recoñecer as fachadas e os sinais miráronse fotos de Panoramax (gaptpro, Toni Serra, IagoGV, Awo) e de Wikimedia Commons. Ningunha está no xogo.</p>
+<h2>Edificios e Catastro</h2>
+<p>Os edificios son unha obra nova feita a partir de datos do Catastro: volumes en 3D con alturas medidas e fachadas debuxadas ou inventadas. Non son información catastral nin teñen valor oficial sobre ningún inmoble, e poden estar equivocados.</p>
+<h2>Descargar os datos</h2>
+<p>Os ficheiros que derivan de bases abertas pódense descargar e reutilizar coa súa mesma licenza:</p>
+<ul>
+<li>ODbL 1.0: <a href="../data/bus/paths.json" download>percorridos</a>, <a href="../data/pilot/route.json" download>tramo xogable</a> (os nomes e posicións das súas paradas, CC BY-SA 4.0), <a href="../data/pilot/ground.binz" download>calzadas e beirarrúas</a> co seu <a href="../data/pilot/ground.json" download>índice</a>, <a href="../data/pilot/traffic.json" download>tráfico e pasos</a>, <a href="../data/pilot/walks.json" download>beirarrúas de peóns</a>, <a href="../data/pilot/drive.json" download>límites do carril</a> e <a href="../data/pilot/street.json" download>sinais e mobiliario</a>.</li>
+<li>CC BY-SA 4.0: <a href="../data/bus/timetable.json" download>horarios</a>.</li>
+</ul>
+<h2>Que é inventado</h2>
+<p>Os comercios e os seus rótulos, os tempos dos semáforos, o tráfico, os pasaxeiros e o interior do bus, que toma como guía un catálogo. O modelo de bus está deducido de fotos.</p>
+<h2>Privacidade</h2>
+<p>A web non usa cookies nin analítica. Garda no teu navegador o idioma e dous axustes do xogo. GitHub, que a aloxa, rexistra o enderezo IP das visitas.</p>
+</section>
+</main>
+<script src="../idioma.js"></script>
+</body>
+</html>
